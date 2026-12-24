@@ -1,0 +1,6 @@
+{
+  "name": "LocalWire",
+  "description": "Hyperlocal U.S. newsroom delivering real-time local metro feeds, live Fahrenheit weather telemetry, offline-first caching, and hands-free audio briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

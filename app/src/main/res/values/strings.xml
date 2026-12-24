@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">LocalWire</string>
+    <string name="nav_front_page">Front Page</string>
+    <string name="nav_local_pulse">Local Pulse</string>
+    <string name="nav_saved">Archive</string>
+    <string name="breaking_wire_label">LIVE WIRE</string>
+    <string name="pull_to_refresh_hint">Updated live from U.S. local desks</string>
+    <string name="audio_briefing_title">Local Audio Briefing</string>
+    <string name="audio_briefing_play">Play Briefing</string>
+    <string name="audio_briefing_pause">Pause</string>
+    <string name="audio_briefing_stop">Stop briefing</string>
+    <string name="audio_briefing_next">Next headline</string>
+    <string name="audio_briefing_prev">Previous headline</string>
+    <string name="reader_back">Back</string>
+    <string name="reader_share">Share story</string>
+    <string name="reader_bookmark">Save story</string>
+    <string name="reader_unbookmark">Remove saved story</string>
+    <string name="reader_listen">Listen to story</string>
+    <string name="reader_open_original">Read Full Original Story</string>
+    <string name="reader_text_size">Text size</string>
+    <string name="search_placeholder">Search local stories, cities, beats…</string>
+    <string name="city_search_placeholder">Search U.S. city, state, or ZIP (e.g. 10001)</string>
+    <string name="empty_saved_title">Your reading archive is empty</string>
+    <string name="empty_saved_subtitle">Tap the bookmark icon on any story to keep it ready for offline reading on your commute.</string>
+    <string name="empty_feed_title">Connecting to local newsrooms…</string>
+    <string name="empty_feed_subtitle">Pull down to refresh your metro wire or switch to another U.S. city desk.</string>
+    <string name="theme_toggle_cd">Toggle newsprint or midnight theme</string>
+    <string name="city_picker_cd">Switch U.S. metro desk</string>
+    <string name="clear_search_cd">Clear search</string>
+    <string name="retry_action">Refresh Wire</string>
+</resources>
